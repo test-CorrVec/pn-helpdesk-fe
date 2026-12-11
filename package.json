@@ -18,7 +18,7 @@
     "@testing-library/jest-dom": "^5.14.1",
     "@testing-library/react": "^13.0.0",
     "@testing-library/user-event": "^14",
-    "@tiptap/core": "^2.11.9",
+    "@tiptap/core": "^2.27.3",
     "@tiptap/extension-heading": "^2.11.9",
     "@tiptap/extension-image": "^2.11.9",
     "@tiptap/extension-link": "^2.11.9",
